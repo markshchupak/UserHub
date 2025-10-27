@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>UserHub · Тестове</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/slick.css" />
+    <link rel="stylesheet" href="css/jquery.fancybox.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="app-header" role="banner">
+        <div class="brand" aria-label="UserHub">
+          <div class="logo">
+            <img class="logo-ico" src="users-svgrepo-com.svg" alt="" />
+          </div>
+          <div class="brand-text">
+            <strong class="brand-title">UserHub</strong>
+            <small class="brand-subtitle">Discover Amazing People</small>
+          </div>
+        </div>
+        <nav class="top-nav" aria-label="Quick actions"></nav>
+      </header>
+
+      <section class="hero" aria-label="Intro">
+        <h1 style="color: #2563eb" ;>Connect with Professionals</h1>
+        <p>
+          Browse through our curated directory of talented professionals. Find
+          the perfect match for your project or network.
+        </p>
+      </section>
+
+      <section class="toolbar" aria-label="Search & sort">
+        <div class="search-group">
+          <div class="search">
+            <label class="visually-hidden" for="searchInput"
+              >Пошук по імені</label
+            >
+            <span class="search-icon" aria-hidden="true"></span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search by name..."
+              autocomplete="off"
+            />
+            <button
+              id="clearSearch"
+              class="clear-btn"
+              aria-label="Очистити пошук"
+              title="Очистити"
+            ></button>
+
+            <button
+              id="sortButton"
+              class="btn-sort"
+              aria-pressed="false"
+              aria-label="Sort by name length"
+            >
+              <span class="sort-icon" aria-hidden="true"></span>
+              <span class="sort-text">Sort by Length</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" aria-live="polite">
+        <div class="stat">
+          <div class="value value-blue" id="statFound">0</div>
+          <div class="label">Users Found</div>
+        </div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="stat">
+          <div class="value value-purple" id="statFav">0</div>
+          <div class="label">Favorites</div>
+        </div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="stat">
+          <div class="value value-green" id="statTotal">0</div>
+          <div class="label">Total Profiles</div>
+        </div>
+      </section>
+
+      <main id="main" class="main" role="main">
+        <div id="grid" class="cards-grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden>Нічого не знайдено</div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-wrap">
+          <div class="footer-col brand-col">
+            <div class="footer_top">
+              <div class="logo small">
+                <img class="logo-ico" src="users-svgrepo-com.svg" alt="" />
+              </div>
+              <p class="foot-user">UserHub</p>
+            </div>
+            <p class="muted">
+              Your ultimate directory for connecting with talented professionals
+              from around the world. Build your network, discover opportunities.
+            </p>
+            <div class="socials">
+              <a href="#" aria-label="Twitter" class="ico tw"></a>
+              <a href="#" aria-label="Facebook" class="ico fb"></a>
+              <a href="#" aria-label="LinkedIn" class="ico in"></a>
+            </div>
+          </div>
+
+          <nav class="footer-col" aria-label="Quick Links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">How It Works</a></li>
+              <li><a href="#">Features</a></li>
+              <li><a href="#">Pricing</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-col" aria-label="Support">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <div>© <span id="year"></span> UserHub. All rights reserved.</div>
+          <div class="made">
+            Made with <span class="heart">♥</span> for developers
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/jquery.fancybox.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
